@@ -1,6 +1,6 @@
 Package: cuentapublicaMX
 Title: Auditorías y Finanzas de Estados y Municipios de México
-Version: 0.1.1
+Version: 0.1.2
 Authors@R:
     person("Miguel Ángel", "Martínez Ríos", , "p42538@correo.uia.mx", role = c("aut", "cre", "cph"),
            comment = c(ORCID = "0000-0002-6101-4663"))
@@ -12,7 +12,7 @@ Description: Reúne bases públicas de dinero público listas para usar. Lo que 
     Geografía. El Presupuesto de Egresos de la Federación aprobado de 2025 a
     2027. Un monto observado no es un desvío probado. Es un paquete
     independiente: no es una herramienta oficial.
-License: MIT + file LICENSE
+License: AGPL-3
 Language: es
 URL: https://github.com/MiguelMarRios/cuentapublicaMX
 BugReports: https://github.com/MiguelMarRios/cuentapublicaMX/issues

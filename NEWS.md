@@ -1,3 +1,7 @@
+# cuentapublicaMX 0.1.2
+
+* Cambia la licencia de MIT a AGPL-3. Para productos cerrados hay licencia comercial con el autor, y los nombres y logos no van incluidos: ver COMERCIAL.md.
+
 # cuentapublicaMX 0.1.1
 
 * `ingresos_propios` queda vacío cuando el municipio no reportó ninguno de sus componentes. Antes salía cero.
