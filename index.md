@@ -1,0 +1,64 @@
+# cuentapublicaMX
+
+English \|
+[Español](https://miguelmarrios.github.io/cuentapublicaMX/README.es.md)
+
+What Mexico’s federal auditor flagged in states and municipalities, and
+how each municipality earns and spends its money. Function names,
+columns and messages are in Spanish.
+
+![Dinero sin aclarar por habitante de cada gobierno
+estatal](reference/figures/ejemplo.png)
+
+## Installation
+
+``` r
+
+pak::pak("MiguelMarRios/cuentapublicaMX")
+```
+
+## How it works
+
+``` r
+
+library(cuentapublicaMX)
+
+obtener_auditorias(2022:2024, estado = "Puebla", sumar = TRUE)
+obtener_auditorias(2024, nivel = "estado")
+obtener_finanzas(2023, estado = "Nuevo León")
+obtener_gasto_estados(2026, trimestre = 3)
+obtener_presupuesto(c(2026, 2027))
+obtener_finanzas(2019:2023, estado = "Edomex", municipio = "Toluca", formato = "por_habitante")
+d <- descargar_asf(desde = 2023)   # the auditor’s full public file, with the text of every action
+```
+
+## How to read the figures
+
+- An observed amount is damage the auditor presumes. It is not proven
+  embezzlement, and it does not point to a person.
+- `en_seguimiento` is still open. `en_investigacion` was not cleared and
+  moved to an investigation.
+- Not every municipality is audited every year. A municipality that is
+  missing may simply not have been audited.
+- Audits cover federal transfers, fiscal years 2016 to 2025. 2025 is
+  incomplete: only the first two of the auditor’s releases.
+- Annual finances of municipalities and states cover 2019 to 2023.
+  Quarterly state spending runs to the third quarter of 2026 and is
+  preliminary.
+- The federal budget is the approved one, 2025 to 2027.
+- Independent package: not an official tool of the auditor (ASF) or
+  INEGI. Cite both as sources.
+
+## Credit
+
+Created by Miguel Ángel Martínez Ríos ([ORCID
+0000-0002-6101-4663](https://orcid.org/0000-0002-6101-4663)). It is free
+to use, adapt and share, also in paid work, under the MIT licence, which
+requires keeping the author’s copyright notice in any copy. If you use
+it in an article, report, map, class or news story, please credit it:
+
+> Martínez Ríos, M. Á. (2026). *cuentapublicaMX: Auditorías, finanzas de
+> estados y municipios y presupuesto federal de México* (version 0.1.0).
+> <https://github.com/MiguelMarRios/cuentapublicaMX>
+
+Cite the institution that produced the data too.
