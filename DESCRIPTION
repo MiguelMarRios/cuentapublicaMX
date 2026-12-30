@@ -1,6 +1,6 @@
 Package: cuentapublicaMX
 Title: Auditorías y Finanzas de Estados y Municipios de México
-Version: 0.1.0
+Version: 0.1.1
 Authors@R:
     person("Miguel Ángel", "Martínez Ríos", , "p42538@correo.uia.mx", role = c("aut", "cre", "cph"),
            comment = c(ORCID = "0000-0002-6101-4663"))

@@ -57,7 +57,7 @@ obtener_auditorias <- function(anio = NULL, estado = NULL, municipio = NULL, niv
 obtener_finanzas <- function(anio = NULL, estado = NULL, municipio = NULL, formato = c("porcentaje", "por_habitante", "pesos"), nivel = c("municipio", "estado")) {
   formato <- match.arg(formato); nivel <- match.arg(nivel); d <- if (nivel == "municipio") cuentapublicaMX::finanzas_municipio else cuentapublicaMX::finanzas_estado; d <- filtra(d[d$anio %in% anio_de(anio, d$anio), ], estado, municipio)
   if (!nrow(d)) { cli::cli_inform(c("!" = "Ese lugar no report\u00f3 en esos a\u00f1os.")); return(d) }
-  z <- nombra(d); d <- z$d; pr <- c("impuestos", "derechos", "productos", "aprovechamientos", "mejoras"); d$ingresos_propios <- rowSums(d[pr], na.rm = TRUE)
+  z <- nombra(d); d <- z$d; pr <- c("impuestos", "derechos", "productos", "aprovechamientos", "mejoras"); d$ingresos_propios <- ifelse(rowSums(!is.na(d[pr])) > 0, rowSums(d[pr], na.rm = TRUE), NA)
   ing <- c(pr, "participaciones", "aportaciones", "financiamiento", "ingresos_propios"); gas <- setdiff(names(d), c(ing, "anio", "cvegeo", "cve_ent", "nombre_estado", "nombre_municipio", "ingreso_total", "gasto_total"))
   if (formato == "porcentaje") { for (v in ing) d[[v]] <- round(100 * por(d[[v]], d$ingreso_total), 1); for (v in gas) d[[v]] <- round(100 * por(d[[v]], d$gasto_total), 1) }
   if (formato == "por_habitante") for (v in c(ing, gas, "ingreso_total", "gasto_total")) d[[v]] <- round(por(d[[v]], z$pob), 1)
