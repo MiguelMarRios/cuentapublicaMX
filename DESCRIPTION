@@ -1,0 +1,28 @@
+Package: cuentapublicaMX
+Title: Auditorías y Finanzas de Estados y Municipios de México
+Version: 0.1.0
+Authors@R:
+    person("Miguel Ángel", "Martínez Ríos", , "p42538@correo.uia.mx", role = c("aut", "cre", "cph"),
+           comment = c(ORCID = "0000-0002-6101-4663"))
+Description: Reúne bases públicas de dinero público listas para usar. Lo que la
+    Auditoría Superior de la Federación observó en el gasto federalizado de
+    estados y municipios, cuentas públicas 2016 a 2025. Los ingresos y gastos
+    de cada municipio y gobierno estatal, 2019 a 2023, y el gasto trimestral
+    de los estados hasta 2026, según el Instituto Nacional de Estadística y
+    Geografía. El Presupuesto de Egresos de la Federación aprobado de 2025 a
+    2027. Un monto observado no es un desvío probado. Es un paquete
+    independiente: no es una herramienta oficial.
+License: MIT + file LICENSE
+Language: es
+URL: https://github.com/MiguelMarRios/cuentapublicaMX
+BugReports: https://github.com/MiguelMarRios/cuentapublicaMX/issues
+Depends: R (>= 4.1.0)
+Imports: cli (>= 3.4.0), stats, territorioMX (>= 0.2.4), utils
+Suggests: testthat (>= 3.0.0)
+Remotes: MiguelMarRios/territorioMX
+Encoding: UTF-8
+LazyData: true
+LazyDataCompression: xz
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1

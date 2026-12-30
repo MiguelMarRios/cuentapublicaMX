@@ -1,0 +1,7 @@
+url: https://miguelmarrios.github.io/cuentapublicaMX/
+lang: es
+template:
+  bootstrap: 5
+  bslib:
+    primary: "#7A1F00"
+    navbar-bg: "#7A1F00"
