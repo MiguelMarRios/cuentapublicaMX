@@ -1,5 +1,10 @@
 # Changelog
 
+## cuentapublicaMX 0.1.1
+
+- `ingresos_propios` queda vacío cuando el municipio no reportó ninguno
+  de sus componentes. Antes salía cero.
+
 ## cuentapublicaMX 0.1.0
 
 - Primera versión: auditorías de la ASF (2016 a 2025), finanzas de
